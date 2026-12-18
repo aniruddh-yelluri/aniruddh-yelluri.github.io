@@ -13,7 +13,7 @@ export const SITE_META = {
 
 export const HERO = {
   name: 'Aniruddh Yelluri',
-  eyebrow: ['ML Systems', 'Reinforcement Learning · Agent Evals · Benchmarks', 'Open to internships'],
+  eyebrow: ['ML Systems', 'RL · Agent Evals · Benchmarks · Robotics', 'Open to internships'],
   intro: 'I’m Aniruddh, an engineering undergrad at NITK Surathkal. My work focuses on reinforcement learning, agent evaluation and benchmark design.',
   about: 'I build environments where I can trace an agent’s decisions, catch mistakes behind a correct answer and see what the reward function misses. I also write software for autonomous bots and build low-latency inference servers.',
   offHours: 'Away from the terminal, I’m usually playing sports or video games',
