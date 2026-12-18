@@ -1,3 +1,4 @@
+import { bindRecoveryLab } from './recoveryLab';
 import { initScrollEffects } from './scrollEffects';
 
 export function enhanceCodex() {
@@ -272,27 +273,8 @@ export function enhanceCodex() {
     });
   });
 
-  // 8. PackCheck mask leakage toggle
-  document.querySelectorAll('[data-packcheck-lab]').forEach((lab) => {
-    const buttons = lab.querySelectorAll('[data-packcheck-mode]');
-    const barrier = lab.querySelector('[data-packcheck-barrier]');
-    const leak = lab.querySelector('[data-packcheck-leak]');
-    const readout = lab.querySelector('[data-packcheck-readout]');
-
-    buttons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const isFaulty = btn.getAttribute('data-packcheck-mode') === 'faulty';
-        buttons.forEach((b) => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
-        if (barrier) barrier.setAttribute('opacity', isFaulty ? '0.25' : '0.85');
-        if (leak) leak.setAttribute('opacity', isFaulty ? '1' : '0');
-        if (readout) {
-          readout.textContent = isFaulty
-            ? 'Target defect: cross-example attention leaks from A′ into B, shifting B’s logits (planned test - no run data yet).'
-            : 'Clean control: document boundary blocks attention across examples; B’s logits stay identical across [A][B], [A′][B], and isolated [B].';
-        }
-      });
-    });
-  });
+  // 8. RecoveryLab
+  document.querySelectorAll('[data-recovery-lab]').forEach(bindRecoveryLab);
 
   // 9. Copy email with accessible feedback and selection fallback
   const copyBtn = document.querySelector('.copy-btn');

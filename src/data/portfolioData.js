@@ -1,10 +1,8 @@
-// Single source of truth for portfolio content, routes, and PackCheck status.
-
 export const SITE_META = {
   name: 'Aniruddh Yelluri',
   defaultTitle: 'Aniruddh Yelluri - Portfolio',
   defaultDescription:
-    'I build inference systems, agent evaluation harnesses, vector search, and robotics software. Seeking remote ML systems & research internships.',
+    'I build ML systems and evaluation environments for AI agents. I’m interested in reinforcement learning, reward design and robotics.',
   email: 'yelluriani@gmail.com',
   github: 'https://github.com/Rudyy75',
   githubRepos: 'https://github.com/Rudyy75?tab=repositories',
@@ -15,10 +13,11 @@ export const SITE_META = {
 
 export const HERO = {
   name: 'Aniruddh Yelluri',
-  eyebrow: ['ML systems', 'Inference · Agent Evals · Robotics', 'Open to internships'],
+  eyebrow: ['ML Systems', 'Reinforcement Learning · Agent Evals · Robotics', 'Open to internships'],
   aboutParagraphs: [
-    'I build low-latency inference servers and vector search engines. I also design evals that catch mistakes AI agents make on the way to a correct answer.',
-    'Working on autonomous rovers got me interested in physical AI. I’m curious about how robots make decisions when sensor readings are noisy and time is tight.',
+    'I build ML systems and evaluation environments for AI agents. I’m interested in how agents learn to make good decisions when tools fail or observations are incomplete.',
+    'I’m an engineering undergrad at NITK Surathkal. I’ve worked on autonomous rovers with noisy sensors, low-latency inference servers and vector search engines.',
+    'With TraceFault, I saw how a correct result can hide a bad decision. With RecoveryLab, I want to explore how to reward agents for checking what happened before acting again. I’d love to bring that work back to robotics.',
     'Away from the terminal, I spend my time on sports and video games :)',
   ],
   primaryCta: 'Explore Systems',
@@ -301,12 +300,20 @@ export const HACKATHON_STRIP = [
   { name: "Impulse '26", place: '3rd Nationally', href: 'https://github.com/Rudyy75/Impulse-26' },
 ];
 
-export const PACKCHECK = {
-  name: 'PackCheck',
-  status: 'Planned',
-  question:
-    'If two unrelated examples share a training sequence, can changing one quietly alter the model’s prediction on the other?',
-  body: 'I’m designing a small PyTorch test for sequence packing. It swaps out the first example while keeping the second fixed, then compares the second example’s output against running it alone on both clean and broken attention masks.',
+export const RECOVERYLAB = {
+  name: 'RecoveryLab',
+  status: 'Research & Development',
+  domain: 'Reinforcement Learning · Agent Evaluation · AI Reliability',
+  question: 'Can an AI agent make the right decision for the wrong reason?',
+  body: 'I’m planning an open-source RL environment for training and evaluating agents under uncertainty. I want to replay the same tool failure across different hidden states and see whether a reward function can tell sound reasoning from luck.',
+  milestones: [
+    'Build deterministic, stateful simulations with controlled tool failures.',
+    'Compare agents and custom models against human decisions in interactive challenges.',
+    'Integrate Verifiers to test rewards across counterfactuals, then explore post-training with GRPO.',
+    'Extend the experiments to robotics and Physical AI with MuJoCo.',
+  ],
+  stack: ['Python', 'PyTorch', 'RLVR', 'GRPO', 'Verifiers', 'React', 'TypeScript'],
+  links: [],
 };
 
 export const ARSENAL = [

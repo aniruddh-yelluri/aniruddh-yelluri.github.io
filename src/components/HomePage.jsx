@@ -1,9 +1,9 @@
 import { useEffect } from 'react';
-import { HERO, PACKCHECK, SITE_META } from '../data/portfolioData';
+import { HERO, RECOVERYLAB, SITE_META } from '../data/portfolioData';
 import { initScrollEffects } from '../scrollEffects';
 import { BrownLeaves, ProjectMotif, TrailChapterMark, NameSketch, PhotoSketch } from './CodexArt';
 import FlagshipStage from './FlagshipStage';
-import PackCheckInteractive from './PackCheckInteractive';
+import RecoveryLabInteractive from './RecoveryLabInteractive';
 import RoboticsOssSection from './RoboticsOssSection';
 import { SocialIcon, withBase } from './SiteChrome';
 import TechnicalArsenal from './TechnicalArsenal';
@@ -30,7 +30,7 @@ export default function HomePage({ baseUrl }) {
     <main id="top">
       <BrownLeaves />
 
-      {/* 00 — Hero + Merged Short About (no college or project mentions) */}
+      {/* 00 — Hero + Merged Short About */}
       <section className="hero" aria-labelledby="hero-heading">
         <div className="wrap">
           <div className="hero-strip" aria-label="Focus areas">
@@ -110,22 +110,31 @@ export default function HomePage({ baseUrl }) {
         </div>
       </section>
 
-      {/* 03 / 04 — Up Next · PackCheck (placed after Robotics & Open Source) */}
+      {/* 03 / 04 — Up Next · RecoveryLab (placed after Robotics & Open Source) */}
       <section id="next" className="codex-section codex-section--tight" aria-labelledby="next-heading">
         <div className="wrap">
           <ChapterHead num="03" id="next-heading" title="Up Next" />
 
-          <aside className="packcheck-note packcheck-note--solo" data-reveal aria-label="PackCheck research note">
-            <div className="packcheck-note__copy">
-              <div className="packcheck-note__head">
+          <aside className="recovery-note" data-reveal aria-label="RecoveryLab research note">
+            <div className="recovery-note__copy">
+              <div className="recovery-note__head">
                 <ProjectMotif type="streams" />
-                <h3>{PACKCHECK.name}</h3>
-                <span className="stage-badge">{PACKCHECK.status}</span>
+                <h3>{RECOVERYLAB.name}</h3>
+                <span className="stage-badge">{RECOVERYLAB.status}</span>
               </div>
-              <p className="packcheck-note__question">{PACKCHECK.question}</p>
-              <p className="packcheck-note__body">{PACKCHECK.body}</p>
+              <p className="work-row__domain">{RECOVERYLAB.domain}</p>
+              <p className="recovery-note__question">{RECOVERYLAB.question}</p>
+              <p className="recovery-note__body">{RECOVERYLAB.body}</p>
+              <details className="recovery-note__body">
+                <summary>Research plan &amp; proposed stack</summary>
+                <ul>{RECOVERYLAB.milestones.map(step => <li key={step}>{step}</li>)}</ul>
+                <p>Planned tools and methods · {RECOVERYLAB.stack.join(' · ')}</p>
+              </details>
+              {RECOVERYLAB.links.filter(({ href }) => URL.canParse(href) && new URL(href).protocol === 'https:').map(({ label, href }) => (
+                <a className="text-action" key={href} href={href}>{label} ↗</a>
+              ))}
             </div>
-            <PackCheckInteractive />
+            <RecoveryLabInteractive />
           </aside>
         </div>
       </section>

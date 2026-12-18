@@ -68,7 +68,7 @@ for (const rel of htmlRoutes) {
 }
 
 const homeHtml = fs.readFileSync(path.join(distDir, 'index.html'), 'utf8');
-for (const expected of ['Aniruddh Yelluri', 'TraceFault', 'Helios', 'VectorForge', 'Tennis Analysis', 'PackCheck', 'yelluriani@gmail.com']) {
+for (const expected of ['Aniruddh Yelluri', 'TraceFault', 'Helios', 'VectorForge', 'Tennis Analysis', 'RecoveryLab', 'REQUEST_TIMEOUT', 'yelluriani@gmail.com']) {
   assert.ok(homeHtml.includes(expected), `Homepage missing SSR text: ${expected}`);
 }
 for (const slug of ['tracefault', 'helios', 'vectorforge', 'tennis']) {
