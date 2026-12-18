@@ -47,9 +47,9 @@ export default function HomePage({ baseUrl }) {
               </h1>
 
               <div className="hero-about">
-                {HERO.aboutParagraphs.map((para) => (
-                  <p key={para}>{para}</p>
-                ))}
+                <p><span className="hero-greeting">Hi!</span> {HERO.intro}</p>
+                <p>{HERO.about}</p>
+                <p>{HERO.offHours} <span className="hero-smile" role="img" aria-label="smile">:)</span></p>
               </div>
 
               <div className="hero__actions">
@@ -103,7 +103,7 @@ export default function HomePage({ baseUrl }) {
             num="02"
             id="robotics-heading"
             title="Robotics & Open Source"
-            subtitle="Embedded hardware, autonomous rovers, and upstream C++ / ROS 2 contributions"
+            subtitle="Embedded hardware, autonomous bots, and upstream C++ / ROS 2 contributions"
           />
 
           <RoboticsOssSection baseUrl={baseUrl} />

@@ -14,12 +14,9 @@ export const SITE_META = {
 export const HERO = {
   name: 'Aniruddh Yelluri',
   eyebrow: ['ML Systems', 'Reinforcement Learning · Agent Evals · Robotics', 'Open to internships'],
-  aboutParagraphs: [
-    'I build ML systems and evaluation environments for AI agents. I’m interested in how agents learn to make good decisions when tools fail or observations are incomplete.',
-    'I’m an engineering undergrad at NITK Surathkal. I’ve worked on autonomous rovers with noisy sensors, low-latency inference servers and vector search engines.',
-    'With TraceFault, I saw how a correct result can hide a bad decision. With RecoveryLab, I want to explore how to reward agents for checking what happened before acting again. I’d love to bring that work back to robotics.',
-    'Away from the terminal, I spend my time on sports and video games :)',
-  ],
+  intro: 'I’m Aniruddh, an engineering undergrad at NITK Surathkal. I build software for autonomous bots, low-latency inference servers and vector search engines.',
+  about: 'Lately, I’ve been building environments to test how AI agents handle things going wrong. That’s what got me curious about reinforcement learning. How do you reward an agent for making a good call when it could just as easily get lucky?',
+  offHours: 'Away from the terminal, I’m usually playing sports or video games',
   primaryCta: 'Explore Systems',
   secondaryCta: 'GitHub',
 };
@@ -296,7 +293,7 @@ export const ROBOTICS_AND_OSS = [
 
 export const HACKATHON_STRIP = [
   { name: "Robotrix '26", place: '1st Nationally', href: 'https://github.com/Rudyy75/Robotrix-26' },
-  { name: "Embedathon '26", place: '1st Winner', href: 'https://github.com/Rudyy75/Embedathon-26' },
+  { name: "Embedathon '26", place: '1st Nationally', href: 'https://github.com/Rudyy75/Embedathon-26' },
   { name: "Impulse '26", place: '3rd Nationally', href: 'https://github.com/Rudyy75/Impulse-26' },
 ];
 

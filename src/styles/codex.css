@@ -484,6 +484,26 @@ html.has-js [data-reveal].is-revealed {
   font-weight: 500;
 }
 
+.hero-greeting, .hero-smile {
+  display: inline-block;
+  color: var(--crimson);
+  font: 400 1.45em/1 var(--font-poster);
+  transform: rotate(-9deg);
+  margin-inline: .1em;
+}
+
+.hero-greeting {
+  text-decoration: underline wavy;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+.hero-smile {
+  font: 600 1.85em/.8 var(--font-sans);
+  vertical-align: middle;
+  transform: rotate(14deg);
+}
+
 .hero__actions {
   margin-top: 24px;
   display: flex;
